@@ -1,0 +1,71 @@
+/* styles/TankPlan.module.css */
+
+/* Основной контейнер плана - адаптивная сетка */
+.planContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    width: 95%;
+    max-width: 1200px;
+    margin: 20px auto;
+    border: 1px solid #d1d5db;
+    background-color: #fff;
+    padding: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+}
+
+/* Стиль для отдельной бочки/емкости */
+.tank {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    color: #fff;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    padding: 5px;
+    text-shadow: 0 0 3px rgba(0,0,0,0.4);
+    font-family: 'Inter', sans-serif;
+}
+
+.tank:hover {
+    opacity: 0.9;
+    transform: scale(1.03);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+.tankTextLg {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 700; /* font-bold */
+}
+
+.tankTextSm {
+    font-size: 0.75rem; /* text-xs */
+    font-weight: 500; /* font-medium */
+}
+
+/* Цветовая кодировка */
+.tank-full {
+    background-color: #dc2626; /* Rot: Gefüllt */
+}
+.tank-empty {
+    background-color: #10b981; /* Grün: Leer */
+}
+.tank-reserved {
+    background-color: #f59e0b; /* Gelb: Reserviert */
+    color: #1f2937; /* Dunkler Text für Kontrast */
+    text-shadow: none;
+}
+.tank-to_be_emptied {
+    background-color: #3b82f6; /* Blau: Wird Leer */
+}
+.tank-config-error {
+    background-color: #ef4444; /* Hellrot: Fehler */
+    color: white;
+}
